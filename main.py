@@ -26,7 +26,7 @@ model = genai.GenerativeModel("gemini-2.0-flash-exp")
 # ===========================
 @st.cache_resource(show_spinner=True)
 def load_vectorstore():
-    embedding_model = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
+    embedding_model = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
     db = FAISS.load_local(
         "faiss_index",
         embedding_model,
