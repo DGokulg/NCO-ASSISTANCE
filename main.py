@@ -7,7 +7,7 @@ from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceEmbeddings
 import google.generativeai as genai
 from huggingface_hub import login
-login(token=st.secrets["HF_TOKEN"])
+login(token="***REMOVED***")
 
 # ===========================
 # 1️⃣ Configuration
@@ -15,7 +15,7 @@ login(token=st.secrets["HF_TOKEN"])
 st.set_page_config(page_title="🔍 NCO 2015 RAG Chatbot", layout="centered")
 
 # Use your Gemini API key (store it securely or set as env variable)
-genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
+genai.configure(api_key="AIzaSyB6NZghN9lYTeTV9f0rIDBssS-j2HMiM6g")
 
 # Load Gemini model
 model = genai.GenerativeModel("gemini-2.0-flash-exp")
