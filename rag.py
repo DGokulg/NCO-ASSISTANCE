@@ -7,6 +7,7 @@ from langchain.embeddings import HuggingFaceEmbeddings
 from langchain.vectorstores import FAISS
 import os
 
+
 # === 1. EXTRACT TEXT AND TABLES PAGE-BY-PAGE ===
 def extract_pdf_content(file_path):
     all_pages = []
@@ -67,7 +68,8 @@ def build_vector_store(docs, persist_path="faiss_index"):
 
 
 # === 5. RUN ===
-pdf_path = '/Users/alanjoshua/Downloads/NCO - 2015.pdf'  # Replace with your file path
+pdf_path = '/Users/gokulganesh d/Downloads/NCO - 2015.pdf'  # Replace with your file path
 pages = extract_pdf_content(pdf_path)
 chunks = chunk_documents(pages, source_name=os.path.basename(pdf_path))
 vector_db = build_vector_store(chunks)
+# C:\Users\gokulganesh d\Downloads

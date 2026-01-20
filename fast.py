@@ -24,7 +24,9 @@ if not GEMINI_API_KEY:
     raise ValueError("❌ Missing GEMINI_API_KEY in environment")
 
 genai.configure(api_key=GEMINI_API_KEY)
-model = genai.GenerativeModel("gemini-2.0-flash-exp")
+model = genai.GenerativeModel("gemini-1.5-flash")
+# gemini-2.0-flash-exp
+
 
 # ===========================
 # 2️⃣ Initialize FastAPI
